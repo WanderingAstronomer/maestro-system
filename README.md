@@ -27,8 +27,9 @@ The repository holds these files:
   handoff, and an orientation prompt for an agent that can't use Claude Code's own tools.
 - `skills/rollover/` is the skill that hands a whole workspace to a fresh set of sessions.
 
-A companion skills marketplace is the install guide. It walks people and agents through setting the system up, and
-points back here for the rules rather than restating them.
+A companion skills marketplace,
+[maestro-marketplace](https://github.com/WanderingAstronomer/maestro-marketplace), is the install guide. It walks
+people and agents through setting the system up, and points back here for the rules rather than restating them.
 
 To adopt the system by hand, start a fresh session in your workspace, add this folder to its context, and tell it to
 adopt the Maestro system. It reads `ONBOARDING.md` and takes it from there.
