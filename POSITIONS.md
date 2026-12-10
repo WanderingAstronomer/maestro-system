@@ -15,7 +15,9 @@ audit of every rule those Maestros had proposed. This file is the result.
    are four shapes: several sessions, software, research, and authored work. A shape only adds to the core; it never
    relaxes it. The test of the design is that someone who never writes code can take the core and one shape and have
    it work.
-2. **Bound to Claude Code, and to no domain.** The workspaces the system runs need not be software. Every core rule
+2. **Bound to Claude Code, and to no domain or scale.** It is a flexible system for any scope of work, from one
+   session to many, and it can take the place of the desktop app's Projects feature. The workspaces it runs need not
+   be software. Every core rule
    is written so that it holds for a household, a practice or a piece of writing as well as for a codebase.
 3. **Desktop-first.** A core step says what the person sees and does in the Claude desktop app. Commands typed into
    a terminal belong to the software shape. Someone who never opens a terminal can run the core.

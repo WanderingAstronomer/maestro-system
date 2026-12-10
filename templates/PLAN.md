@@ -16,6 +16,11 @@ the work, the accounts and services it depends on, and, where there is code, the
 open candidate, what each environment serves and at which commit, and the state of the hosted checks. Say what is
 wrong and who owns it, and what could not be read.
 
+## Account
+
+This workspace runs under <the Claude account and organisation>. Its skills, plugins and connectors belong to that
+account and are present only there.
+
 ## Sensitive information and what may leave
 
 This workspace <governs / does not govern> sensitive information (declared at founding, register R<n>). Sensitive

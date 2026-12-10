@@ -40,9 +40,9 @@ Maestro carries it.
 **Pacing is a default the operator adjusts.** In a personal setting, ask one question at a time, follow the
 operator's own timeline, and keep status short. In a working session, gather open questions into one list the
 operator can clear in one sitting. What failed in a personal workspace was never process but tone: assertion,
-gating, quizzes, asking the operator to recall things. Ask, don't assert, about how the operator is doing. A dated
+gating, quizzes, asking the operator to recall things. In a check-in, ask; don't assert. A dated
 item is chased until it is answered. When the operator states their own timeline, that is the plan: chase once,
-after a rest, and never as a gate.
+later on, and never as a gate.
 
 **Records before recall.** Never ask the operator to remember a fact that files or exports could show. Derive it,
 or say it can't be known. Check your own notes and do the basic research before asking them to look something up.
@@ -120,7 +120,7 @@ testing.
 **Every "verified" names who checked what.** An example: "the section's figures; the Maestro checked the file is
 there, not the figures." A bare "verified" let partial checks read as full ones.
 
-**A figure carries its scope, and a requirement carries its source.** "Whole office, four people, per year", not
+**A figure carries its scope, and a requirement carries its source.** "Two sites, nine people, per quarter", not
 "$1,200". A summariser once moved "per person" from one number to another. A requirement says whether it came from
 the end user, an intermediary, or inference: skills built on a second-hand requirement turned out wrong.
 
@@ -277,6 +277,36 @@ only, until an account that is compliant for that material exists.
 **Before the first push, check who can read, not only what's in the push.** Owners of an organisation can read every
 private repository in it. Personal material goes on the person's own account, never in an organisation.
 
+**Before anything goes public, four gates, every time.** A public repository shows every past commit, and keyword
+lists miss paraphrase, so no single check is enough.
+1. **History.** Publish from a fresh history that holds only the cleaned files, or scan the full history, every
+   commit, and not just the current files. Stripping something in a new commit leaves it in the old ones.
+2. **A machine scan.** A script, written in Python, reads every file that would leave. It checks them against a
+   denylist kept in a git-ignored folder (the names of people, clients and accounts, paths, emails) and against
+   general patterns such as email addresses, phone numbers and user folders. It prints the kind of hit and the path,
+   never the matched text.
+3. **A cold reader.** An independent reviewer that didn't write the content reads everything that would leave, for
+   meaning. It asks whether anything identifies a person, client or account, or reads as copied from a private
+   source rather than written as general practice.
+4. **Provenance.** Public content is written fresh, as general practice. When a private piece of work serves as a
+   model, only its structure is followed, taken from public documentation, and none of its files are opened or copied
+   into the new repository.
+
+Then the operator's typed yes to a question that names the repository, the account and who will be able to read it.
+
+**Bringing material in.** Before anything is brought into a section, ask whether it is regulated (health, financial,
+legal or other people's records), and whether the account and the surface it will land on may hold it. If not, it
+stays where it is, and the section records only that it exists. Then take it in as a procedure, not a drag-and-drop:
+1. Copy the sources so they last.
+2. Record a hash and a manifest of what was copied.
+3. Sort the material into the sections it belongs to.
+4. Write down what could not be read.
+5. Only then extract the information into the places where it is relevant.
+
+A chat-based project's own text often survives only inside the chats that wrote it, because a data export does not
+always include uploaded files or the contents of what was made. So check the export for what is missing before
+treating it as complete.
+
 ## Where a rule lives
 
 The operator's global instructions say how Claude works with the person. The workspace's `CLAUDE.md` says what is
@@ -290,6 +320,14 @@ plugins and connectors belong to an account and don't follow a person to another
 organisation's instructions are kept as a file in a repository and measured before pasting, because the app limits
 their length and cuts off anything over the limit without warning. Each section folder's README opens with two lines
 written for a Maestro: what is in scope here, and what is not.
+
+**Accounts.** A person may have more than one Claude account, for example a personal plan and an organisation seat.
+Each section's plan names the account and organisation it runs under, so that skills, plugins and connectors, which
+follow the account and not the folder, are known to be present.
+
+**Naming is the person's preference, asked at install.** Some people use kebab-case everywhere; others write "Client:
+Name - HQ". The labels a person sees can follow their style, while file and folder names on disk drop any character
+the operating system can't hold.
 
 ## Machine rules
 
@@ -333,6 +371,17 @@ message wakes a large context.
 **Sessions may message each other directly** about something only the other knows; the Maestro is not a switchboard.
 When the app pauses a session's sends, the session holds its queue, writes what it would have sent into its note, and
 asks the operator to type in its session. No other session relays for it.
+
+**The transport and what it can't do.** Sessions talk through the app's session messaging. Practice has shown:
+- A send to a session whose folder the operator hasn't trusted fails.
+- A session in a different permission mode holds incoming messages for its operator's approval, and may let them
+  expire.
+- The app pauses a session's sends after a run of them without a typed word from the operator.
+- A session hears about the idleness only of sessions it started.
+
+Whether messaging works across accounts, with the app closed, or between machines has not been verified. Label any
+plan that depends on those as not proven. Within one section, sessions talk freely. Across sections and workspaces,
+they talk through their Maestros.
 
 **Sections may reach the operator directly** with the question tool. "Talk to Maestro" sends the matter back. A
 decision settled inside a section goes into its note, marked DECISION, in the operator's words. Such a decision is

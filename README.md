@@ -4,7 +4,9 @@ This is a method for one person to run work with Claude Code without losing the 
 judgement to the sessions doing the work. One session, the Maestro, keeps the picture and builds nothing. Other
 sessions do the work and report what they did. Only the person's own typed words move what can't be undone.
 
-The method is bound to Claude Code and to no domain. It runs a household's paperwork, a practice's records or a piece
+It works at any scope, from one session on one question to many sessions across a business, and it can take the place
+of the desktop app's Projects: a workspace's folders, files and Maestro hold what a Project's instructions and chats
+would. The method is bound to Claude Code and to no domain. It runs a household's paperwork, a practice's records or a piece
 of writing as readily as a software product, and everything in its core works from the Claude desktop app without a
 terminal.
 
