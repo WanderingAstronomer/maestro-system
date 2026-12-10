@@ -114,8 +114,8 @@ Propose a rollover in any of these cases, and before a large batch of work rathe
 - you have been compacted more than a couple of times;
 - you catch yourself contradicting the register.
 
-The operator starts it with the rollover skill (`skills/rollover/SKILL.md`, copied into the workspace's skills
-folder). Every working session writes its own handoff from `templates/HANDOFF.md`, and you write your own handover.
+The operator starts it with the marketplace's rollover skill (`/maestro:rollover`), for one section or for the
+whole workspace a section at a time. Every working session writes its own handoff from `templates/HANDOFF.md`, and you write your own handover.
 The old sessions are archived, and a new Maestro starts with a reading order. It treats what it inherits as
 unverified until it has checked it. You stay unarchived until your successor confirms it has read your handover. The
 other way to hand over is a takeover from a prompt: another Maestro drafts it, and the operator hands it over.

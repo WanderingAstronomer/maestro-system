@@ -27,7 +27,7 @@ The repository holds these files:
 - `SYSTEM-PROMPT.md` is a draft of the personal system prompt that governs every session the person runs.
 - `templates/` holds the workspace instructions (`CLAUDE.md`), the plan, the register, the mailbox note, the rollover
   handoff, and an orientation prompt for an agent that can't use Claude Code's own tools.
-- `skills/rollover/` is the skill that hands a whole workspace to a fresh set of sessions.
+- `skills/rollover/` points to the rollover skill, which now ships in the marketplace as `/maestro:rollover`.
 
 A companion skills marketplace,
 [maestro-marketplace](https://github.com/WanderingAstronomer/maestro-marketplace), is the install guide. It walks

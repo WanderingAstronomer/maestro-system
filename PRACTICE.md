@@ -226,7 +226,7 @@ piece. Compact at a fixed, generous threshold rather than at the edge of the win
 ## Handing over
 
 A Maestro's context degrades over days, not at a fixed event. A rollover replaces the whole set of sessions at once,
-on the operator's command (`skills/rollover/SKILL.md`):
+on the operator's command (the marketplace's `/maestro:rollover`):
 - every working session writes its own handoff, and the Maestro writes its own handover;
 - the old sessions are archived, which deletes nothing;
 - a new Maestro starts with a reading order;

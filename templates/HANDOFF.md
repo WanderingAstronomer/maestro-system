@@ -38,7 +38,14 @@ Worktrees, checkouts, containers, databases, scheduled tasks, logs: each by path
 
 ### The Maestro's handover
 
-Rewritten whole, never appended: the ground truth, read from the sources with the time; the order of work and what
+Rewritten whole, never appended. It opens with three lists, in this order:
+1. Dated items, earliest first.
+2. The open questions waiting on the operator, as asked, unanswered and undropped.
+3. Every answer or ruling given by someone other than the operator (an installer, another session, a relayed
+   message), by register number, marked pending the operator's confirmation. It binds the successor as a restriction
+   until the operator confirms it.
+
+Then: the ground truth, read from the sources with the time; the order of work and what
 each next step waits on; the register's last entry number; whether the workspace governs sensitive information, and
 where its "what may leave" table is; each money ceiling with its running count; how the operator is to be spoken to
 and what only they may do; every section's handoff by path; what is open with the operator; the Maestro's own calls
